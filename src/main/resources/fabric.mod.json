@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "riptidehud",
+  "version": "${version}",
+  "name": "Riptide HUD",
+  "authors": ["Paradise"],
+  "description": "Time Riptide launches with a crosshair gauge and track Elytra flight. Press ] to adjust the HUD and optional assists.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["paradise.riptidehud.RiptideHud"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "icon": "assets/riptidehud/icon.png"
+}

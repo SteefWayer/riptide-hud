@@ -1,0 +1,17 @@
+{
+ "key.category.riptidehud.controls":"Riptide HUD",
+ "key.riptidehud.open":"Open Riptide HUD settings",
+ "key.riptidehud.display":"Toggle HUD visibility",
+ "key.riptidehud.style":"Switch ring / panel",
+ "key.riptidehud.launch":"Toggle auto launch",
+ "key.riptidehud.swim":"Toggle swim up",
+ "key.riptidehud.equip":"Toggle Elytra equip",
+ "key.riptidehud.glide":"Toggle Elytra deployment",
+ "key.riptidehud.fly":"Start / stop Auto Fly",
+ "key.riptidehud.guide":"Toggle aim guide",
+ "key.riptidehud.goal":"Cycle launch angle preset",
+ "key.riptidehud.pitch":"Toggle Auto Fly aim",
+ "key.riptidehud.return":"Toggle glide return after water launch",
+ "key.riptidehud.gauges":"Cycle flight HUD visibility",
+ "key.riptidehud.stop":"Disable all assists"
+}
